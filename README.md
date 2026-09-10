@@ -4,12 +4,6 @@
 
 ---
 
-## 🚀 Live Application
-
-🌐 **Live URL:** http://13.126.132.138:5000  
-
----
-
 ## 📌 Project Overview
 
 This project predicts whether a wine sample is **Good** or **Bad** based on its physicochemical properties.
